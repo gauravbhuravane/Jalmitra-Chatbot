@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JalMitra – Your Water Awareness Assistant</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Applying the Poppins font to the body */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Custom styles for the wave SVG */
+        .wave-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+            z-index: 0;
+        }
+        .wave-container svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 150px;
+        }
+        .wave-shape-fill {
+            fill: #0099ff; /* A nice shade of blue for the wave */
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-cyan-50 to-blue-100 text-slate-800 antialiased">
+
+    <!-- Main container with relative positioning for the wave -->
+    <div class="relative min-h-screen flex flex-col items-center justify-center p-4 overflow-hidden">
+        
+        <!-- Content wrapper with z-index to stay above the wave -->
+        <main class="z-10 w-full max-w-4xl text-center">
+            
+            <!-- Header Section -->
+            <header class="mb-8">
+                <div class="flex items-center justify-center gap-4 mb-4">
+                    <!-- Water Drop Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM5.5 9.5a.5.5 0 01.5-.5h2a.5.5 0 01.5.5v5a.5.5 0 01-1 0V10H6a.5.5 0 01-.5-.5zm3 .5a.5.5 0 000-1h3a.5.5 0 000 1h-3z" clip-rule="evenodd" />
+                        <path d="M10 3a7 7 0 100 14 7 7 0 000-14zM9 5a1 1 0 112 0 1 1 0 01-2 0zM6.5 9a.5.5 0 000 1h7a.5.5 0 000-1h-7z" />
+                         <path fill-rule="evenodd" d="M10 1.5A8.5 8.5 0 001.5 10c0 4.694 3.806 8.5 8.5 8.5s8.5-3.806 8.5-8.5S14.694 1.5 10 1.5zM10 0a10 10 0 100 20 10 10 0 000-20z" clip-rule="evenodd" />
+                         <path d="M10 5.5a.5.5 0 01.5.5v3.5a.5.5 0 01-1 0V6a.5.5 0 01.5-.5z" />
+                         <path d="M10 12a1 1 0 100 2 1 1 0 000-2z" />
+                    </svg>
+                    <h1 class="text-4xl md:text-5xl font-bold text-slate-900">
+                        JalMitra
+                    </h1>
+                </div>
+                <p class="text-xl md:text-2xl font-semibold text-blue-700">Your Water Awareness Assistant</p>
+            </header>
+
+            <!-- Introduction Paragraph -->
+            <section class="mb-10 max-w-2xl mx-auto">
+                <p class="text-base md:text-lg text-slate-700 leading-relaxed">
+                    Welcome to JalMitra! Our intelligent assistant is here to help you discover simple and effective ways to conserve water in your daily life. Ask questions, get tips, and learn how you can contribute to a more sustainable future, one drop at a time.
+                </p>
+            </section>
+
+            <!-- Call to Action Button -->
+            <section>
+                <a href="https://www.un.org/sustainabledevelopment/water-and-sanitation/" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-block bg-green-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-green-600 transition-transform transform hover:scale-105 duration-300 ease-in-out">
+                    Learn More About Saving Water
+                </a>
+            </section>
+        </main>
+
+        <!-- Decorative Wave SVG Background -->
+        <div class="wave-container" style="height: 150px; overflow: hidden;" >
+            <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z" style="stroke: none; fill: rgba(0, 153, 255, 0.5);"></path>
+            </svg>
+        </div>
+         <div class="wave-container" style="height: 180px; overflow: hidden;" >
+            <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C149.99,150.00 271.49,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z" style="stroke: none; fill: rgba(0, 153, 255, 0.2);"></path>
+            </svg>
+        </div>
+
+
+        <!-- Footer Section -->
+        <footer class="absolute bottom-4 text-center text-slate-600 z-10">
+            <p>Created with ❤️ for a Greener Planet.</p>
+        </footer>
+    </div>
+
+    <!-- Voiceflow Chatbot Script -->
+    <script type="text/javascript">
+      (function(d, t) {
+          var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+          v.onload = function() {
+            window.voiceflow.chat.load({
+              verify: { projectID: '689227829993cb05ea42edeb' },
+              url: 'https://general-runtime.voiceflow.com',
+              versionID: 'production',
+              voice: {
+                url: "https://runtime-api.voiceflow.com"
+              }
+            });
+          }
+          v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+      })(document, 'script');
+    </script>
+
+</body>
+</html>
